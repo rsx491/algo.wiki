@@ -13,4 +13,12 @@ The averages for these 3 sorting algorithms can be summarized with the following
 * merge sort 43/seconds
 * heap sort 47/seconds 
 
+Output:
+
+![quick_sort_output](https://github.com/rsx491/algo/blob/master/quick_sort_output.png)
+
+![merge_sort_output](https://github.com/rsx491/algo/blob/master/merge_sort_output.png)
+
+![heap_sort_output](https://github.com/rsx491/algo/blob/master/heap_sort_output.png)
+
 
