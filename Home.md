@@ -15,10 +15,13 @@ The averages for these 3 sorting algorithms can be summarized with the following
 
 Output:
 
+Quick Sort
 ![quick_sort_output](https://github.com/rsx491/algo/blob/master/quick_sort_output.png)
 
+Merge Sort
 ![merge_sort_output](https://github.com/rsx491/algo/blob/master/merge_sort_output.png)
 
+Heap Sort
 ![heap_sort_output](https://github.com/rsx491/algo/blob/master/heap_sort_output.png)
 
 
